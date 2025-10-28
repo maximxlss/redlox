@@ -1,0 +1,14 @@
+[package]
+name = "redlox_derive"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "redlox_derive"
+path = "src/lib.rs"
+proc-macro = true
+
+[dependencies]
+proc-macro2 = { version = "1.0.95", features = ["span-locations"] }
+quote = "1.0.40"
+syn = { version = "2.0.101", features = ["full"] }

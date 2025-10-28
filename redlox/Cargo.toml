@@ -1,0 +1,12 @@
+[package]
+name = "redlox"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.98"
+utf8-chars = "3.0.5"
+redlox_derive = { path = "../redlox_derive" }
+zerocopy = "0.8.25"
+zerocopy-derive = "0.8.25"
+syn = { version = "2.0.101", features = ["full"] }

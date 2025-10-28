@@ -1,0 +1,69 @@
+[test.lox:0:0] LParen:
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+^
+[test.lox:0:1] NumericLiteral(5.0):
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+ ^
+[test.lox:0:3] Minus:
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+   ^
+[test.lox:0:5] LParen:
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+     ^
+[test.lox:0:6] NumericLiteral(3.0):
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+      ^
+[test.lox:0:8] Minus:
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+        ^
+[test.lox:0:10] NumericLiteral(1.0):
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+          ^
+[test.lox:0:11] RParen:
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+           ^
+[test.lox:0:12] RParen:
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+            ^
+[test.lox:0:14] Plus:
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+              ^
+[test.lox:0:16] Minus:
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+                ^
+[test.lox:0:17] NumericLiteral(1.0):
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+                 ^
+[test.lox:0:19] Plus:
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+                   ^
+[test.lox:0:21] NumericLiteral(1234.0):
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+                     ^^^^
+[test.lox:0:26] Minus:
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+                          ^
+[test.lox:0:28] LParen:
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+                            ^
+[test.lox:0:29] LParen:
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+                             ^
+[test.lox:0:30] NumericLiteral(234.0):
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+                              ^^^
+[test.lox:0:33] RParen:
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+                                 ^
+[test.lox:0:34] RParen:
+(5 - (3 - 1)) + -1 + 1234 - ((234))
+                                  ^
+[test.lox:3:0] StringLiteral(0):
+"hello" + "world"
+^^^^^^^
+[test.lox:3:8] Plus:
+"hello" + "world"
+        ^
+[test.lox:3:10] StringLiteral(1):
+"hello" + "world"
+          ^^^^^^^
